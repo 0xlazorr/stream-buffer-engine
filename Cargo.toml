@@ -2,7 +2,7 @@
 name = "stream-buffer-engine"
 version = "0.1.0"
 edition = "2021"
-authors = ["0xlazorr <maintainers@example.com>"]
+authors = ["0xlazorr"]
 description = "High-Throughput Stream Engine & Zero-Copy Buffer Parser in Rust"
 license = "MIT"
 
